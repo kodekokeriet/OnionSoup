@@ -47,3 +47,9 @@ appstore/apps/MiiPC/miipc
 appstore/apps/MiiPC/samples/
 src/miipc/build/
 src/bookReader/bokhylle
+
+# Soup Catch app files are built from sdk/template by build.sh
+/appstore/apps/SoupCatch/game
+/appstore/apps/SoupCatch/config.json
+/appstore/apps/SoupCatch/launch.sh
+/appstore/apps/SoupCatch/icon.png

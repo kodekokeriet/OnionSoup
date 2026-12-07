@@ -1,0 +1,8 @@
+{
+    "name": "Soup Catch",
+    "description": "Catch the vegetables, dodge the bones. A tiny native game made with Soup SDK: no emulator, no SDL, straight on the Miyoo hardware.",
+    "version": "0.1.0",
+    "author": "Onion Soup",
+    "category": "Examples",
+    "devices": ["283", "354"]
+}
