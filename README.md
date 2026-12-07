@@ -59,6 +59,10 @@ make release   # inside aemiii91/miyoomini-toolchain
 
 The GitHub Actions workflows build the release zip on every push, and the `App Store catalog` workflow packages the App Store apps and publishes the catalog.
 
+## Native games: Soup SDK
+
+[`sdk/`](sdk/README.md) is a small, self-contained C library for games that run natively on the Miyoo, without an emulator or SDL: framebuffer, MI_GFX 2D engine, MI_AO audio and NEON. It includes a template game and builds on a PC with SDL2 for development.
+
 ## Credits and license
 
 Onion Soup is a fork of [Onion](https://github.com/OnionUI/Onion) by the OnionUI team and its contributors. All credit for the operating system it builds on goes to them. The default theme is based on Silky by DiMo; the original credits are kept in `static/dist/Themes/OnionSoup/`.

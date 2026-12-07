@@ -1,0 +1,6 @@
+{
+"label":"Soup Catch",
+"icon":"icon.png",
+"launch":"launch.sh",
+"description":"Soup SDK template game"
+}
